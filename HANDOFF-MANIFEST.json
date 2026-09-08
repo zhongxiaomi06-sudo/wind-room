@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "state": "BUILDING",
+  "app": "wind-room",
+  "package": "@eazo/wind-room",
+  "port": 5113,
+  "skill": "compose-wind-chimes",
+  "generatedAt": "2026-09-04T00:00:00.000Z",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 106,
+      "sha256": "820a5ce0827a1c8be684fc346b46809d515bfc1df49f19bc5ed4524583b2e22c"
+    },
+    {
+      "path": "APP_PACKAGE.md",
+      "bytes": 3874,
+      "sha256": "3f895aa5c72dd24174b57077814543eee2950ff556499d1145b30de2e2f60440"
+    },
+    {
+      "path": "apps/wind-room/ARCHITECTURE.md",
+      "bytes": 1311,
+      "sha256": "531ec1c7916ad81232293d1fa502810dcd9252cca844fa2fd696fdcfe3ecc0af"
+    },
+    {
+      "path": "apps/wind-room/content/approved-visual-v1.png",
+      "bytes": 2435129,
+      "sha256": "93a8864842cef28fd1aab60fa0430052ee36b815adc35ea3831a49947225121e"
+    },
+    {
+      "path": "apps/wind-room/content/data-manifest.json",
+      "bytes": 767,
+      "sha256": "6c73577056f9770a4730928b234c4588bc788d4c3311b93f12c9b24be0ffd7b2"
+    },
+    {
+      "path": "apps/wind-room/content/rights-ledger.tsv",
+      "bytes": 413,
+      "sha256": "e972c372f778fffdcd77e4cb84d85e5da7f56e6ff62e31928598360a91882127"
+    },
+    {
+      "path": "apps/wind-room/CONTENT.md",
+      "bytes": 895,
+      "sha256": "42874117418b0d9c73b5b2c32b596fb59537dd586d99b9b16916b011987b892d"
+    },
+    {
+      "path": "apps/wind-room/DESIGN.md",
+      "bytes": 1605,
+      "sha256": "353205913d80d4ea6f4308eec443b7b847c3d614942e0d8aad50e8102615e3fd"
+    },
+    {
+      "path": "apps/wind-room/index.html",
+      "bytes": 476,
+      "sha256": "642e4638abfce5dde36c5e7a64067878921c3cb9d35ff650bbef054619079fa1"
+    },
+    {
+      "path": "apps/wind-room/LICENSE",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "apps/wind-room/package.json",
+      "bytes": 535,
+      "sha256": "de4af227066e9bfe8c9a959f59d6c3425d46b7fc5560496ad731a00a0f0c1162"
+    },
+    {
+      "path": "apps/wind-room/PRODUCT.md",
+      "bytes": 1254,
+      "sha256": "db0ba70d2f0c7f240e26b893aa87b53ffcb71e10196348398b6b775d824bf22b"
+    },
+    {
+      "path": "apps/wind-room/public/LICENSE.txt",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "apps/wind-room/public/NOTICE.txt",
+      "bytes": 451,
+      "sha256": "79c20e84fc6383e3d815bdefb73bf2e367e9a14d98b546fbff15e4a586a23924"
+    },
+    {
+      "path": "apps/wind-room/README.md",
+      "bytes": 833,
+      "sha256": "8a134b4c7165a3125ab78c6f4b633cf85b2feaf072889c0c7a8fc4e9202347f4"
+    },
+    {
+      "path": "apps/wind-room/RELEASE.md",
+      "bytes": 957,
+      "sha256": "0ae219ecee99a3838431411cf7973c55b079db8d03da416c7e38dc43468a07c5"
+    },
+    {
+      "path": "apps/wind-room/src/App.tsx",
+      "bytes": 13495,
+      "sha256": "7c07c333076188939b6b259bf51b9542a7c8abd4d839b33b25f356f49c9eb7fd"
+    },
+    {
+      "path": "apps/wind-room/src/audio.ts",
+      "bytes": 3440,
+      "sha256": "aedf09c6ee3e8ef898631b897932cd73a0557c43e687c4115bd82e253f837208"
+    },
+    {
+      "path": "apps/wind-room/src/chimes.ts",
+      "bytes": 3043,
+      "sha256": "5fee33d79dfc070f8ebc82cee1184a3e59e652ff5b45ab9668152b086b385956"
+    },
+    {
+      "path": "apps/wind-room/src/commerce.ts",
+      "bytes": 1197,
+      "sha256": "b717fd68e65fb416ebf56640ccd434e9adbee493833174b630947520fc01d937"
+    },
+    {
+      "path": "apps/wind-room/src/composition.test.ts",
+      "bytes": 1386,
+      "sha256": "23839bd44be69d98cc1dd07ef01e6b8c26cb9039147d90841a9b5ff9fd96c837"
+    },
+    {
+      "path": "apps/wind-room/src/composition.ts",
+      "bytes": 3853,
+      "sha256": "8d461f6eecef1e75cd7fdc0bebd8b027332ba2b67a9adbb65a034a9ca16e9650"
+    },
+    {
+      "path": "apps/wind-room/src/eazo.ts",
+      "bytes": 1066,
+      "sha256": "ac17fd032e311be28d5c95a3d1d773885bf17701e5423bd9b0db1a743a51ca6d"
+    },
+    {
+      "path": "apps/wind-room/src/gestures.ts",
+      "bytes": 924,
+      "sha256": "e0d690ef1d68e67edd86b480b19dfea97f6eceb4fed52b0b5b7da8decc806949"
+    },
+    {
+      "path": "apps/wind-room/src/main.tsx",
+      "bytes": 236,
+      "sha256": "f6406e11478ea3e58ba521df287d48f47bc2479ee126354cfba677d38ad29882"
+    },
+    {
+      "path": "apps/wind-room/src/strudel.d.ts",
+      "bytes": 231,
+      "sha256": "ecf12c90fed16d551f66f5739c7ff09d85206358103b7464f0f0ef771dc74f58"
+    },
+    {
+      "path": "apps/wind-room/src/styles.css",
+      "bytes": 21695,
+      "sha256": "b6f50a737f0dbd20de66e5ef1cd793a1bbc17fb6884294be287be28074851a1a"
+    },
+    {
+      "path": "apps/wind-room/TESTING.md",
+      "bytes": 1321,
+      "sha256": "1064c8e9962db7275cda53ec5885db3cc9df38c8709c899045f2210db62d5ac0"
+    },
+    {
+      "path": "apps/wind-room/tests/e2e/project.spec.ts",
+      "bytes": 3531,
+      "sha256": "ea401166ddbca69b0b9f18d1b7976f58fecad5b1cd96296ac921a54597de4c2c"
+    },
+    {
+      "path": "apps/wind-room/tsconfig.json",
+      "bytes": 211,
+      "sha256": "8ae32cc4df03a33ab2885ddc06eb460ef70d206020d832d3a54fff2ed8d724c0"
+    },
+    {
+      "path": "apps/wind-room/vite.config.ts",
+      "bytes": 206,
+      "sha256": "1856db5923421d6f515a0229433a9e6d223f162a124b2d7eb586c5f994cd4532"
+    },
+    {
+      "path": "build/assets/dist-B_wIfByU.js",
+      "bytes": 650665,
+      "sha256": "a85863dbbfc7722d2c4e7ae86ef318034141aef10370dce602c007768f464357"
+    },
+    {
+      "path": "build/assets/index-B_Wt5xQl.css",
+      "bytes": 18415,
+      "sha256": "8a2537097cc888918843a405c018fa2ba1236095d25ad42acf4174a0518498c8"
+    },
+    {
+      "path": "build/assets/index-CZLfu-QK.js",
+      "bytes": 207392,
+      "sha256": "60be84e551e923f65c595b58d5d539198027f3cff03037d44bf828c80711e4ed"
+    },
+    {
+      "path": "build/index.html",
+      "bytes": 574,
+      "sha256": "c0fa6776269fcb721d0b1ca2c6ed80ee4ce64e27b9010e32e1d41966f989b032"
+    },
+    {
+      "path": "build/LICENSE.txt",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "build/NOTICE.txt",
+      "bytes": 451,
+      "sha256": "79c20e84fc6383e3d815bdefb73bf2e367e9a14d98b546fbff15e4a586a23924"
+    },
+    {
+      "path": "config/eazo-sdk-browser-shims.ts",
+      "bytes": 1768,
+      "sha256": "b137815f6ba411790bc3aa1e28508e31cdad86f4e6bb443925fcedb92f1c4cd0"
+    },
+    {
+      "path": "docs/standards/ASSET-SOURCES.md",
+      "bytes": 4126,
+      "sha256": "ac470b18df90934fadc4b051421ac83640d118c6a514c9753e9d82ef6d74b506"
+    },
+    {
+      "path": "docs/standards/COMPONENTS.md",
+      "bytes": 1037,
+      "sha256": "f31750c8139186b8056a4e432b50f08a9769c2908a626b37f7d08133aea533a5"
+    },
+    {
+      "path": "docs/standards/DESIGN.md",
+      "bytes": 2430,
+      "sha256": "5dc285b66e2b006af025c02e1fea846c8caf9b85cee9bfb21a7e55b96232ca7e"
+    },
+    {
+      "path": "docs/standards/DOCUMENTATION.md",
+      "bytes": 860,
+      "sha256": "0573f986c1b5e7dd84c1ec705b7e65f3833d4b2f9c82cfa375170678eea0ca58"
+    },
+    {
+      "path": "docs/standards/EAZO-HANDOFF.md",
+      "bytes": 601,
+      "sha256": "67411a26ee69c4ee0088ed1cea1224d955347d35d6d769416586b55377315ab7"
+    },
+    {
+      "path": "docs/standards/INHOUSE-QUALITY.md",
+      "bytes": 1754,
+      "sha256": "8bc62d8ea28ada36c07e84642d8e94d3c3cca8b37bf16d63fbadeb5b5ace2fc9"
+    },
+    {
+      "path": "docs/standards/MOBILE.md",
+      "bytes": 1509,
+      "sha256": "8dadf24c5fad596581ebbe1dcfcc2338649b1e759c8ebfa7888c5d30f7c17a82"
+    },
+    {
+      "path": "docs/standards/OWNER-PREFERENCES.md",
+      "bytes": 3277,
+      "sha256": "8c0d0f459935e92f32d19a566069570e8e784afce9b88717d5bca278c7083ea3"
+    },
+    {
+      "path": "docs/standards/WORKFLOW.md",
+      "bytes": 1183,
+      "sha256": "a53c2e7a1cd9724e6f5b28c6585eaab213d4133329f97ca2cb714f9513a07545"
+    },
+    {
+      "path": "HANDOFF-STATUS.md",
+      "bytes": 565,
+      "sha256": "5915445937866d60c002f1c95c95375f2c17922b115091c143a3578cb0748042"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "sha256": "c1e9d58176c0bfcd1b6070c01f47dfeff53ba3e94fd33e1b3740b326953fe71c"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1181,
+      "sha256": "2819224815a6701abd070eb7b1f21b58430e625fd29302db24be0f7a2cc48eef"
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "bytes": 281,
+      "sha256": "91e856548e2fb889d59e89883b0d9f2ffacef975dfea9a65825e4a10ede6dae5"
+    },
+    {
+      "path": "packages/contracts/src/flags.ts",
+      "bytes": 488,
+      "sha256": "d3aebc9fcd510cfae5129c677768728fce3a855e383feb938cec9a65863d093c"
+    },
+    {
+      "path": "packages/contracts/src/host.ts",
+      "bytes": 2685,
+      "sha256": "ff385dac6accbc1e769b86607d682e63d8f90e0d5014ee4fb8c60713f638df0f"
+    },
+    {
+      "path": "packages/contracts/src/index.ts",
+      "bytes": 108,
+      "sha256": "69afaedb243b29310a7659c67ac8d4cafd0e1115995bde7260c8450b826b1412"
+    },
+    {
+      "path": "packages/contracts/src/manifest.ts",
+      "bytes": 958,
+      "sha256": "f81851835841509461ac9cf08fbd9c96112c1898c65a85d041f7ca67acddd50f"
+    },
+    {
+      "path": "packages/contracts/src/test-result.ts",
+      "bytes": 559,
+      "sha256": "2e00572afcbe6ce24ad638cee442c99ce25cc38d3537b60981604c8568591999"
+    },
+    {
+      "path": "packages/contracts/tsconfig.json",
+      "bytes": 66,
+      "sha256": "8f6e85eeaa8025fe7b2f01763e03f32540d3e2869ae857490d685098460f4e3a"
+    },
+    {
+      "path": "packages/platform/package.json",
+      "bytes": 385,
+      "sha256": "7af6fe1429ebf7c4681ac87b81a20f58bae7565712637b1973d5c918e89ff62b"
+    },
+    {
+      "path": "packages/platform/src/adapters.ts",
+      "bytes": 7499,
+      "sha256": "09af8fd46e0f8125f969a18331c6b66891ee579a1329d496c76b1e755dc78b01"
+    },
+    {
+      "path": "packages/platform/src/atomic-cache.ts",
+      "bytes": 715,
+      "sha256": "4e309f8ee556b98d52ff6d4aa1dfe4ff9be03e5829b86161e5ea96fc190204f6"
+    },
+    {
+      "path": "packages/platform/src/flags.ts",
+      "bytes": 1330,
+      "sha256": "b5a9daafbb53db4fb6f7f834deb11ad8a27595a7c01ab5ea79f1babe9f92e8f8"
+    },
+    {
+      "path": "packages/platform/src/index.ts",
+      "bytes": 123,
+      "sha256": "1e00b9e33d8a134bb2407c805f959b17ee9132d90f71e20b27d37094a784f3b5"
+    },
+    {
+      "path": "packages/platform/src/manifest-validator.ts",
+      "bytes": 974,
+      "sha256": "adb10964949eabde5c992bf2a6b961f712488aaf2bf5f3656228900c24284542"
+    },
+    {
+      "path": "packages/platform/src/platform.test.ts",
+      "bytes": 7147,
+      "sha256": "a6d4f9dfb0ba1dc68a7e60966e8e833b3f62fd19de83557e9c7fe8ee3d678701"
+    },
+    {
+      "path": "packages/platform/tsconfig.json",
+      "bytes": 66,
+      "sha256": "8f6e85eeaa8025fe7b2f01763e03f32540d3e2869ae857490d685098460f4e3a"
+    },
+    {
+      "path": "packages/ui/package.json",
+      "bytes": 469,
+      "sha256": "1f6627e76b50443065e4c519140b00a85dd7fe4fa68bc545df1eecf8d0ab0adb"
+    },
+    {
+      "path": "packages/ui/src/audio.test.ts",
+      "bytes": 3605,
+      "sha256": "ab46cab74e088e1f6487bb68726d1d22ff0d2048ab59fca238b52774e03313ab"
+    },
+    {
+      "path": "packages/ui/src/audio.ts",
+      "bytes": 2871,
+      "sha256": "c802e4c47094746e2f3e83679778bbd0cf32ed2fee236ba4ffc20b67e33aa2d1"
+    },
+    {
+      "path": "packages/ui/src/device.test.ts",
+      "bytes": 2905,
+      "sha256": "dcc78a7324ee4264d598ad0a3b4246496d0c78849001f57aeef2b518f5140b7a"
+    },
+    {
+      "path": "packages/ui/src/device.ts",
+      "bytes": 1199,
+      "sha256": "8469d7ef420f0c7c6d07be2688953f88c871e37603d2598fbc6343caf57c0cbf"
+    },
+    {
+      "path": "packages/ui/src/ExperienceShell.tsx",
+      "bytes": 1284,
+      "sha256": "8eaae5210678fb1016f61772f416f2fa2a7e4da7e19bcbcf1f00b7e35eef9dfd"
+    },
+    {
+      "path": "packages/ui/src/index.ts",
+      "bytes": 152,
+      "sha256": "4a139637c93ba2b17a40fbd1532e51706b25408095dc0fa02a287e8b9b0a25d5"
+    },
+    {
+      "path": "packages/ui/src/MobilePrimitives.tsx",
+      "bytes": 2078,
+      "sha256": "cc184b309ec78345b026cbd09ac110bc8165596ee86f06f9ecb20aaaa9a12edc"
+    },
+    {
+      "path": "packages/ui/src/ResultCard.tsx",
+      "bytes": 773,
+      "sha256": "36d7a3284e2436f03d7e38cfe9790a3e2c3e8cb079e3cae270a7df8ee89cf932"
+    },
+    {
+      "path": "packages/ui/src/styles.css",
+      "bytes": 4389,
+      "sha256": "c14dddb0ebbc31e282df19cd4d872a396e3e227b48049004ef7f8d0eeb8de944"
+    },
+    {
+      "path": "packages/ui/tsconfig.json",
+      "bytes": 66,
+      "sha256": "8f6e85eeaa8025fe7b2f01763e03f32540d3e2869ae857490d685098460f4e3a"
+    },
+    {
+      "path": "playwright.config.ts",
+      "bytes": 974,
+      "sha256": "e22734b84ef68e65dae2dd03fe0bf16ab05dfef19473becb86f51f725e7aec1a"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 108437,
+      "sha256": "a0590e8d57595bd8e03afa6a20e57f4325b3eb32f744174f166a5724ce1f73ce"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "bytes": 137,
+      "sha256": "19669c97b8b99868afef6734bcd6d9b45706aaf7eff0c2d9ea3ce6086bb09462"
+    },
+    {
+      "path": "README.md",
+      "bytes": 647,
+      "sha256": "12fce224719722d7b6fe4e7acf0773f3f0b7403329bc943d12f1f94346e55712"
+    },
+    {
+      "path": "scripts/validate-package.mjs",
+      "bytes": 1232,
+      "sha256": "590e2b5eaa1b9d7f9aef9080ac9926fa5886448a630600d22c6f554eb0b0f9e2"
+    },
+    {
+      "path": "skills/compose-wind-chimes/agents/openai.yaml",
+      "bytes": 317,
+      "sha256": "859884f828b5d608fe3dfa236eb5d40537f0d470b42e575a568cbc3faa848cc4"
+    },
+    {
+      "path": "skills/compose-wind-chimes/assets/showcase.json",
+      "bytes": 1151,
+      "sha256": "6dfc9aa96d6d0abac637b8499f9b41444d5545a497a8df0eab314c732c263088"
+    },
+    {
+      "path": "skills/compose-wind-chimes/scripts/showcase.mjs",
+      "bytes": 242,
+      "sha256": "3601544f88b727d8f05ac954e17348d7ac5926880422511c2d5e8741568da04b"
+    },
+    {
+      "path": "skills/compose-wind-chimes/SKILL.md",
+      "bytes": 1028,
+      "sha256": "b58881f5657625bc8ac5e5b56e4378e418871d2ee8a6594bfdc29a2661c63aea"
+    },
+    {
+      "path": "tests/e2e/support.ts",
+      "bytes": 2039,
+      "sha256": "396010d9059d024c846bc0276c17f015b72a1c9ee09b1e5bf493df3515749a42"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "bytes": 616,
+      "sha256": "a0100d2f3c18f32db2cfffbe16bd3c891fdeafbfc2262bf22f9be2ec8ce99101"
+    },
+    {
+      "path": "types.d.ts",
+      "bytes": 62,
+      "sha256": "78e91e6407bfc80e012efa2602f3ee2a17cd571170a206d7c5656858c2e9ab25"
+    }
+  ]
+}

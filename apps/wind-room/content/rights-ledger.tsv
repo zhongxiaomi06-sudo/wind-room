@@ -1,0 +1,3 @@
+assetId	assetType	sourceUrl	sourceVersion	licenseId	status	reviewer	reviewedAt
+approved-visual-v1	image	OpenAI image generation in this project conversation	exec-3eeff49c-7ca8-409c-ae73-a8d7ccc6fb43	OpenAI-generated-owner-approved	approved-reference-only	钟笑咪	2026-09-08
+strudel-web	software	https://codeberg.org/uzu/strudel	@strudel/web@1.3.0	AGPL-3.0-or-later	approved-source-required	钟笑咪	2026-09-08

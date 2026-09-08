@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compose Wind Chimes"
+  short_description: "Design harmonious pentatonic wind-chime arrangements through"
+  default_prompt: "Create and refine an immersive wind-chime composition whose materials, placement, movement, and pentatonic voices remain harmonious in every supported arrangement."

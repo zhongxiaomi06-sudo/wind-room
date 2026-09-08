@@ -1,0 +1,24 @@
+{
+  "contractVersion": 1,
+  "skill": "compose-wind-chimes",
+  "app": "wind-room",
+  "package": "@eazo/wind-room",
+  "port": 5113,
+  "title": "Wind Room",
+  "domain": "Design harmonious pentatonic wind-chime arrangements through touch, wind, material, and spatial composition.",
+  "scenario": "Enter a breezy manga window, touch living wind chimes, and arrange a pentatonic piece that always sounds beautiful.",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "steps": [
+    "Enter directly from the feed and experience one visible gust that moves every hanging chime and performs the ensemble phrase.",
+    "Touch, flick, and drag individual chimes to hear material-specific notes with movement-matched visual feedback.",
+    "Let the camera automatically favor the selected chime without breaking the 2.5D room composition.",
+    "Open Compose, rise to the oblique rail view, and reorder or swap chimes from the seven-material shelf.",
+    "Hear a complete harmonious pentatonic wind phrase from the custom arrangement, then Remix or Done."
+  ],
+  "evidence": [
+    "Completed core loop plus explicit rights and readiness blockers."
+  ]
+}

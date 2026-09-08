@@ -1,0 +1,35 @@
+{
+  "name": "eazo-wind-room-material-package",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.12.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhongxiaomi06-sudo/wind-room.git"
+  },
+  "engines": {
+    "node": ">=24.20.0 <27",
+    "pnpm": ">=11.12.0 <12"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @eazo/wind-room dev",
+    "lint": "oxlint --ignore-pattern '**/node_modules/**' --deny-warnings apps/wind-room packages scripts",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "vitest run apps/wind-room/src --passWithNoTests",
+    "build": "pnpm --filter @eazo/wind-room build",
+    "test:e2e": "playwright test",
+    "skill:validate": "node skills/compose-wind-chimes/scripts/showcase.mjs --json",
+    "integrity": "node scripts/validate-package.mjs",
+    "verify": "pnpm integrity && pnpm skill:validate && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@types/node": "24.10.1",
+    "@vitest/coverage-v8": "4.1.11",
+    "oxlint": "1.80.0",
+    "typescript": "6.0.3",
+    "vite": "8.2.2",
+    "vitest": "4.1.11"
+  }
+}

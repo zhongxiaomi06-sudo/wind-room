@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 1,
+  "appId": "wind-room",
+  "buildVersion": "0.1.0-building",
+  "contentVersion": "visual-reference.1",
+  "schemaVersions": {
+    "rightsLedger": 1
+  },
+  "createdAt": "2026-09-08T00:00:00+08:00",
+  "rollbackBuildVersion": "0.0.0-empty",
+  "files": [
+    {
+      "path": "approved-visual-v1.png",
+      "sha256": "93a8864842cef28fd1aab60fa0430052ee36b815adc35ea3831a49947225121e",
+      "licenseId": "OpenAI-generated-owner-approved",
+      "sourceIds": [
+        "approved-visual-v1"
+      ]
+    }
+  ],
+  "datasets": [],
+  "totalBytes": 2435129,
+  "blocked": [
+    "Approved visual is a design reference only and is not shipped as the runtime background."
+  ],
+  "agplCorrespondingSource": "https://github.com/zhongxiaomi06-sudo/wind-room"
+}
