@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { initialMuted, persistMuted, playWindPhrase, stopAll, strikeChime, unlockAudio } from './audio';
 import { CHIMES, DEFAULT_ACTIVE, SPARE_CHIMES, type ChimeId } from './chimes';
-import { PACKS, purchasePack, restorePacks, type PurchaseState } from './commerce';
+import { getEntitlements, PACKS, purchasePack, restorePacks, type PurchaseState } from './commerce';
 import { arrangementName } from './composition';
 import { beginGesture, finishGesture, type GestureStart } from './gestures';
 import { onHostExit, track } from './eazo';
+import sceneArt from '../content/approved-visual-v2.webp';
 
 type Mode = 'room' | 'compose' | 'complete' | 'packs' | 'done';
+const FOCUS_VIEWS = [4, 1, 3, 2] as const;
 
 function ChimeShape({ id }: { id: ChimeId }) {
   if (id === 'bamboo') return <span className="shape bamboo"><i /><i /><i /></span>;
@@ -45,7 +47,7 @@ function HangingChime({ id, index, focused, motion, compose, onStrike, onReplace
   };
   return (
     <button
-      className={`hanging-chime slot-${index + 1}${focused ? ' is-focused' : ''}`}
+      className={`hanging-chime slot-${index + 1} material-${id}${focused ? ' is-focused' : ''}`}
       style={{ '--swing': `${motion}deg` } as React.CSSProperties}
       aria-label={`${CHIMES[id].label}, hook ${index + 1}`}
       onPointerDown={handleDown}
@@ -72,8 +74,10 @@ export function App() {
   const [audioReady, setAudioReady] = useState<'locked' | 'ready' | 'unavailable'>('locked');
   const [playing, setPlaying] = useState(false);
   const [gust, setGust] = useState(1);
+  const [cameraView, setCameraView] = useState(0);
   const [seed, setSeed] = useState(17);
   const [purchaseState, setPurchaseState] = useState<PurchaseState>('idle');
+  const [entitlements, setEntitlements] = useState<Record<string, boolean>>({});
   const firstInteraction = useRef(false);
   const resetTimers = useRef<number[]>([]);
   const title = useMemo(() => arrangementName(active), [active]);
@@ -81,6 +85,7 @@ export function App() {
   const clearMotionTimers = () => { for (const timer of resetTimers.current) window.clearTimeout(timer); resetTimers.current = []; };
   const runGust = () => {
     setGust((value) => value + 1);
+    setCameraView((value) => (value + 1) % 6);
     setMotion({ 0: -16, 1: 13, 2: -11, 3: 17 });
     resetTimers.current.push(window.setTimeout(() => setMotion({ 0: -4, 1: 3, 2: -2, 3: 4 }), 1250));
     track('opening_gust');
@@ -115,12 +120,24 @@ export function App() {
     return () => { clearMotionTimers(); stopAll(); offHost(); document.removeEventListener('visibilitychange', onVisibility); };
   }, []);
 
+  useEffect(() => {
+    if (mode !== 'packs') return;
+    void getEntitlements().then(setEntitlements);
+  }, [mode]);
+
+  useEffect(() => {
+    if (mode !== 'room' || focused !== null) return;
+    const timer = window.setInterval(() => setCameraView((value) => (value + 1) % 6), 4200);
+    return () => window.clearInterval(timer);
+  }, [focused, mode]);
+
   const strike = (id: ChimeId, force: number, direction: number) => {
     const index = active.indexOf(id);
     if (index >= 0) {
       setFocused(index);
       setMotion((current) => ({ ...current, [index]: direction * (7 + force * 13) || 8 }));
       resetTimers.current.push(window.setTimeout(() => setMotion((current) => ({ ...current, [index]: 0 })), 700));
+      resetTimers.current.push(window.setTimeout(() => setFocused(null), 1500));
     }
     strikeChime(id, force, direction, muted);
     track('first_chime_touch', { material: id });
@@ -157,17 +174,27 @@ export function App() {
     setMuted(next); persistMuted(next);
     if (!next) { const ready = await unlockAudio(); setAudioReady(ready ? 'ready' : 'unavailable'); }
   };
+  const resolvedCameraView = mode === 'compose' ? 5 : focused === null ? cameraView : (FOCUS_VIEWS[focused] ?? cameraView);
 
   return (
     <main className={`wind-app mode-${mode}`} onPointerDownCapture={() => { void unlock(); }} onKeyDownCapture={() => { void unlock(); }}>
       <header className="topbar">
-        <div className="wordmark"><span>W</span><b>WIND ROOM</b></div>
+        <button className="back-control" onClick={() => setMode('room')} aria-label="Back to the room">‹</button>
         <button className="round-control" onClick={() => void toggleMute()} aria-label={muted ? 'Turn sound on' : 'Mute sound'} aria-pressed={muted}>
           {muted ? '×' : '♪'}
         </button>
       </header>
 
-      <section className={`room-stage gust-${gust % 2}${playing ? ' is-playing' : ''}${focused === null ? '' : ` focus-${focused}`}`} aria-label="A summer window with hanging wind chimes">
+      <section className={`room-stage view-${resolvedCameraView} gust-${gust % 2}${playing ? ' is-playing' : ''}${focused === null ? '' : ` focus-${focused}`}`} data-camera-view={resolvedCameraView} aria-label="A summer window with hanging wind chimes">
+        <div className="scene-camera" aria-hidden="true">
+          <img className="scene-art" src={sceneArt} alt="" />
+          <img className="scene-layer layer-curtain" src={sceneArt} alt="" />
+          <img className="scene-layer layer-chimes" src={sceneArt} alt="" />
+          <img className="scene-layer layer-hand" src={sceneArt} alt="" />
+          <img className="scene-layer layer-ledge" src={sceneArt} alt="" />
+          <img className="scene-layer layer-leaves" src={sceneArt} alt="" />
+        </div>
+        <div className="scene-depth" aria-hidden="true" />
         <div className="cube ceiling" /><div className="cube left-wall" /><div className="cube right-wall" />
         <div className="window-view">
           <div className="sun-disc" /><div className="cloud cloud-one" /><div className="cloud cloud-two" />
@@ -183,7 +210,6 @@ export function App() {
           ))}
         </div>
         <div className="sill"><div className="plant"><i /><i /><i /><b /></div><span className="sun-patch" /></div>
-        {mode === 'room' && <p className="scene-whisper">Touch the wind</p>}
       </section>
 
       {mode === 'room' && (
@@ -196,11 +222,11 @@ export function App() {
       {mode === 'compose' && (
         <section className="compose-dock" aria-label="Compose wind chimes">
           <div className="compose-heading"><div><small>YOUR WIND</small><h1>{title}</h1></div><button onClick={() => setMode('room')} aria-label="Close compose">×</button></div>
-          <p className="compose-help">{selected ? 'Now choose a hook' : sourceSlot === null ? 'Tap a chime, then a hook' : 'Choose another hook to swap'}</p>
+          <p className="compose-help">{selected ? `${CHIMES[selected].shortLabel} selected. Choose a hook` : sourceSlot === null ? 'Choose a chime from the wooden ledge' : 'Choose another hook to swap'}</p>
           <div className="material-shelf" aria-label="Material shelf">
             {SPARE_CHIMES.map((id) => (
               <button key={id} draggable className={selected === id ? 'is-selected' : ''} onClick={() => { setSourceSlot(null); setSelected(id); strikeChime(id, 0.3, 0, muted); }} onDragStart={(event) => event.dataTransfer.setData('text/chime', id)} aria-pressed={selected === id} aria-label={CHIMES[id].label}>
-                <ChimeShape id={id} /><span>{CHIMES[id].shortLabel}</span>
+                <span>{CHIMES[id].shortLabel}</span>
               </button>
             ))}
           </div>
@@ -232,14 +258,20 @@ export function App() {
                 <div><small>PERMANENT SET</small><h2>{pack.name}</h2><p>{pack.note}</p></div>
                 <div className="pack-actions">
                   <button onClick={() => void playWindPhrase(preview, 40 + index, muted)} aria-label={`Preview ${pack.name}`}>Preview</button>
-                  <button onClick={async () => { setPurchaseState('purchasing'); const result = await purchasePack(pack.id); setPurchaseState(result); track('purchase_result', { result }); }} aria-label={`Unlock ${pack.name}`}>{purchaseState === 'purchasing' ? '…' : 'Unlock'}</button>
+                  <button disabled={entitlements[pack.id]} onClick={async () => {
+                    setPurchaseState('purchasing');
+                    const result = await purchasePack(pack.id);
+                    setPurchaseState(result);
+                    if (result === 'purchased') setEntitlements((current) => ({ ...current, [pack.id]: true }));
+                    track('purchase_result', { result });
+                  }} aria-label={entitlements[pack.id] ? `${pack.name} owned` : `Unlock ${pack.name}`}>{entitlements[pack.id] ? 'Owned' : purchaseState === 'purchasing' ? '…' : 'Unlock'}</button>
                 </div>
               </article>;
             })}
           </div>
           {purchaseState === 'unavailable' && <p className="commerce-note">Purchases are available inside Eazo.</p>}
           {purchaseState === 'failed' && <p className="commerce-note">Purchase could not be completed.</p>}
-          <button className="restore" onClick={async () => { const result = await restorePacks(); setPurchaseState(result ? 'purchased' : 'unavailable'); }}>Restore purchases</button>
+          <button className="restore" onClick={async () => { const result = await restorePacks(); setPurchaseState(result ? 'purchased' : 'unavailable'); if (result) setEntitlements(result); }}>Restore purchases</button>
           <a className="source-link" href="/NOTICE.txt" target="_blank" rel="noreferrer">Source &amp; licenses</a>
         </section>
       )}

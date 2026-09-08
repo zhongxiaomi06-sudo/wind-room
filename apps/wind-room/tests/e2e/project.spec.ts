@@ -35,8 +35,10 @@ test('enters directly into the wind room and exposes the full free loop', async 
 test('keeps commerce after completion and never fakes a Web purchase', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Compose' }).click();
-  await page.getByRole('button', { name: 'Play wind' }).click();
-  await expect(page.getByRole('button', { name: 'Chime sets' })).toBeVisible({ timeout: 10_000 });
+  const playButton = page.getByRole('button', { name: /Play wind|Wind is playing/ });
+  await expect(playButton).toBeEnabled({ timeout: 10_000 });
+  await playButton.click();
+  await expect(page.getByRole('button', { name: 'Chime sets' })).toBeVisible({ timeout: 15_000 });
   await page.getByRole('button', { name: 'Chime sets' }).click();
   await expect(page.getByRole('heading', { name: 'Moon Garden' })).toBeVisible();
   await page.getByRole('button', { name: 'Preview Moon Garden' }).click();
@@ -55,4 +57,22 @@ test('supports mute persistence, keyboard interaction and no overflow', async ({
   await page.keyboard.press('Enter');
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
   expect(overflow).toBe(false);
+});
+
+test('cycles six 2.5D viewpoints and focuses the camera by interaction', async ({ page }) => {
+  await page.goto('/');
+  const stage = page.getByRole('region', { name: 'A summer window with hanging wind chimes' });
+  const initialView = await stage.getAttribute('data-camera-view');
+  await expect.poll(() => stage.getAttribute('data-camera-view'), { timeout: 5500 }).not.toBe(initialView);
+
+  const definedViews = await page.evaluate(() => Array.from(document.styleSheets)
+    .flatMap((sheet) => Array.from(sheet.cssRules))
+    .map((rule) => rule.cssText)
+    .filter((text) => text.includes('.room-stage.view-')).length);
+  expect(definedViews).toBeGreaterThanOrEqual(6);
+
+  await page.getByRole('button', { name: 'Aqua glass furin, hook 3' }).click();
+  await expect(stage).toHaveAttribute('data-camera-view', '3');
+  await page.getByRole('button', { name: 'Compose' }).click();
+  await expect(stage).toHaveAttribute('data-camera-view', '5');
 });

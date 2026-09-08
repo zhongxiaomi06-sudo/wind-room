@@ -20,6 +20,7 @@
     "build": "pnpm --filter @eazo/wind-room build",
     "test:e2e": "playwright test",
     "skill:validate": "node skills/compose-wind-chimes/scripts/showcase.mjs --json",
+    "manifest:refresh": "node scripts/refresh-manifest.mjs",
     "integrity": "node scripts/validate-package.mjs",
     "verify": "pnpm integrity && pnpm skill:validate && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
   },

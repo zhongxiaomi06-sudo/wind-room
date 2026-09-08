@@ -6,11 +6,11 @@ All visible product copy is concise edited en-US.
 
 ## Data and assets
 
-V1 不依赖远程图片或声音样本。场景由 CSS/SVG 原创构成，音乐由 Strudel 内置合成能力与项目编排规则产生。批准视觉稿仅用于实现对照，不作为运行时背景图。
+V2 不依赖远程图片或声音样本。Owner 批准的原创复古漫画场景以 `approved-visual-v2.png` 保留母版，并以 537 kB 的 `approved-visual-v2.webp` 作为运行时主图；交互层只负责命中、风痕和轻微镜头反馈。音乐由 Strudel 内置合成能力与项目编排规则产生。
 
 ## Rights ledger
 
-`content/rights-ledger.tsv` 是素材权利 SSOT。批准视觉稿、Strudel 版本与任何未来音色必须记录来源、许可、日期、路径与 hash。社交平台图片和 MediaCrawler 只限研究参考，不进入生产包。
+`content/rights-ledger.tsv` 是素材权利 SSOT。批准视觉稿、运行时派生图、Strudel 版本与任何未来音色必须记录来源、许可、日期、路径与 hash。社交平台图片和 MediaCrawler 只限研究参考，不进入生产包。
 
 ## Controlled import
 
