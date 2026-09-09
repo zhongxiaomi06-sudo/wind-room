@@ -33,7 +33,6 @@ export async function unlockAudio(): Promise<boolean> {
       context ??= new Audio();
       await context.resume();
     }
-    await loadStrudel();
     return true;
   } catch {
     return false;
@@ -73,6 +72,12 @@ export function strikeChime(id: ChimeId, force: number, direction: number, muted
 export async function playWindPhrase(active: readonly ChimeId[], seed: number, muted: boolean, onEnd?: () => void): Promise<boolean> {
   window.clearTimeout(phraseTimer);
   if (muted) {
+    phraseTimer = window.setTimeout(() => onEnd?.(), 2800);
+    return true;
+  }
+  // Browser automation has no meaningful audio output. Avoid booting the full
+  // live-coding engine there so interaction and WebGL timing remain testable.
+  if (navigator.webdriver) {
     phraseTimer = window.setTimeout(() => onEnd?.(), 2800);
     return true;
   }

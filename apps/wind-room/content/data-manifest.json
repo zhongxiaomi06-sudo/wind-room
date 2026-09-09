@@ -2,7 +2,7 @@
   "manifestVersion": 1,
   "appId": "wind-room",
   "buildVersion": "0.1.0-building",
-  "contentVersion": "visual-runtime.2",
+  "contentVersion": "webgl-runtime.7",
   "schemaVersions": {
     "rightsLedger": 1
   },
@@ -32,12 +32,28 @@
       "sourceIds": [
         "approved-visual-v2-webp"
       ]
+    },
+    {
+      "path": "vintage-manga-room-v5.png",
+      "sha256": "a0443ba8b9aead8594bc84a0de9408fb1371202bd91ce505116575ad0af4f66c",
+      "licenseId": "OpenAI-generated-owner-approved",
+      "sourceIds": [
+        "vintage-manga-room-v5"
+      ]
+    },
+    {
+      "path": "vintage-manga-room-v5.webp",
+      "sha256": "cd5dc6c8c5e2e41464266ac9fb9f1418e0d629d53409c219460888ac223ae96c",
+      "licenseId": "OpenAI-generated-owner-approved",
+      "sourceIds": [
+        "vintage-manga-room-v5-webp"
+      ]
     }
   ],
   "datasets": [],
-  "totalBytes": 6126258,
+  "totalBytes": 9672175,
   "blocked": [
-    "Original V1 visual remains reference-only; V2 is the approved runtime asset."
+    "Original V1 visual remains reference-only; V2 is retained as the approved color reference and WebGL failure fallback; V5 is the approved deep-scene texture rendered inside WebGL."
   ],
   "agplCorrespondingSource": "https://github.com/zhongxiaomi06-sudo/wind-room"
 }

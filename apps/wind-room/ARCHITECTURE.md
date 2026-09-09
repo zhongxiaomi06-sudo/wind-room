@@ -8,7 +8,8 @@
 - `audio.ts`: lazy Strudel runtime, Web Audio touch cues, mute and lifecycle stop
 - `commerce.ts` / `eazo.ts`: optional host contracts with honest Web fallback
 - `approved-visual-v2.png`: Owner-approved 9:16 runtime scene with all primary and spare chime materials
-- `styles.css`: transparent interaction geometry and six-plane 2.5D camera system over the approved scene
+- `WindRoom3D.tsx`: isolated Three.js/WebGL 2 room, layered scene geometry, PBR aged brass, damped pendulum motion, deforming curtains, direct object manipulation and orbit camera system
+- `styles.css`: accessible projected hit targets and product UI layered above WebGL
 
 ## State and persistence
 
@@ -16,7 +17,7 @@ UI 主状态为 `room → compose → complete → compose | packs | done`。静
 
 ## Shared mobile behavior
 
-使用 `100dvh`、四边 safe area、44px 目标、pointer 与键盘等价入口、短屏压缩和横屏双栏。主图与纱帘、风铃、手、木台、前景叶片形成远中近六个深度面；六个镜头状态自动循环，触摸时切到材质焦点，Compose 使用俯视状态。横屏改为全宽裁切，交互命中层与可见素材解耦；`prefers-reduced-motion` 固定正面视角并取消过渡。
+使用 `100dvh`、四边 safe area、44px 目标、pointer 与键盘等价入口、短屏压缩和横屏双栏。Three.js 负责真实透视、遮挡、立体材质与六个相机坐标，风铃在 requestAnimationFrame 渲染循环中执行阻尼摆，窗帘网格逐帧形变。连续拖拽值保存在运行时 ref 和 Three.js 对象中，不触发 React 逐帧重渲染；拖动物体改变三轴姿态、深度和释放速度，拖动空白空间改变轨道相机。`prefers-reduced-motion` 固定正面视角并停止持续摆动。WebGL 初始化或上下文失败时才回退到批准静态视觉。
 
 ## Fallbacks
 

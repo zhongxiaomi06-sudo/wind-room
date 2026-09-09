@@ -1,67 +1,13 @@
-import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { initialMuted, persistMuted, playWindPhrase, stopAll, strikeChime, unlockAudio } from './audio';
 import { CHIMES, DEFAULT_ACTIVE, SPARE_CHIMES, type ChimeId } from './chimes';
 import { getEntitlements, PACKS, purchasePack, restorePacks, type PurchaseState } from './commerce';
 import { arrangementName } from './composition';
-import { beginGesture, finishGesture, type GestureStart } from './gestures';
 import { onHostExit, track } from './eazo';
-import sceneArt from '../content/approved-visual-v2.webp';
+import { WindRoom3D } from './WindRoom3D';
 
 type Mode = 'room' | 'compose' | 'complete' | 'packs' | 'done';
 const FOCUS_VIEWS = [4, 1, 3, 2] as const;
-
-function ChimeShape({ id }: { id: ChimeId }) {
-  if (id === 'bamboo') return <span className="shape bamboo"><i /><i /><i /></span>;
-  if (id === 'aged-brass' || id === 'cast-iron') return <span className={`shape bell ${id}`}><i /></span>;
-  if (id === 'aqua-glass' || id === 'smoke-glass') return <span className={`shape furin ${id}`}><i /><b /></span>;
-  if (id === 'wood-cubes') return <span className="shape cubes"><i /><i /><i /></span>;
-  if (id === 'blue-ceramic') return <span className="shape ceramic"><i /></span>;
-  if (id === 'shell') return <span className="shape shells"><i /><i /><i /></span>;
-  if (id === 'silver-tube') return <span className="shape silver"><i /><i /></span>;
-  if (id === 'jade-tablets') return <span className="shape jade"><i /><i /><i /></span>;
-  return <span className="shape stoneware"><i /><i /></span>;
-}
-
-interface HangingChimeProps {
-  id: ChimeId;
-  index: number;
-  focused: boolean;
-  motion: number;
-  compose: boolean;
-  onStrike(id: ChimeId, force: number, direction: number): void;
-  onReplace?(index: number): void;
-  onDropMaterial?(index: number, id: ChimeId): void;
-}
-
-function HangingChime({ id, index, focused, motion, compose, onStrike, onReplace, onDropMaterial }: HangingChimeProps) {
-  const start = useRef<GestureStart | null>(null);
-  const handleDown = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    start.current = beginGesture(event);
-    event.currentTarget.setPointerCapture?.(event.pointerId);
-  };
-  const handleUp = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    const gesture = finishGesture(start.current ?? beginGesture(event), event);
-    start.current = null;
-    onStrike(id, gesture.force, gesture.direction);
-    if (compose) onReplace?.(index);
-  };
-  return (
-    <button
-      className={`hanging-chime slot-${index + 1} material-${id}${focused ? ' is-focused' : ''}`}
-      style={{ '--swing': `${motion}deg` } as React.CSSProperties}
-      aria-label={`${CHIMES[id].label}, hook ${index + 1}`}
-      onPointerDown={handleDown}
-      onPointerUp={handleUp}
-      onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') onStrike(id, 0.45, 0); }}
-      onDragOver={(event) => event.preventDefault()}
-      onDrop={(event) => { const material = event.dataTransfer.getData('text/chime') as ChimeId; if (CHIMES[material]) onDropMaterial?.(index, material); }}
-    >
-      <span className="cord" />
-      <span className="chime-motion"><ChimeShape id={id} /></span>
-      {compose && <span className="hook-number">0{index + 1}</span>}
-    </button>
-  );
-}
 
 export function App() {
   const [mode, setMode] = useState<Mode>('room');
@@ -185,37 +131,25 @@ export function App() {
         </button>
       </header>
 
-      <section className={`room-stage view-${resolvedCameraView} gust-${gust % 2}${playing ? ' is-playing' : ''}${focused === null ? '' : ` focus-${focused}`}`} data-camera-view={resolvedCameraView} aria-label="A summer window with hanging wind chimes">
-        <div className="scene-camera" aria-hidden="true">
-          <img className="scene-art" src={sceneArt} alt="" />
-          <img className="scene-layer layer-curtain" src={sceneArt} alt="" />
-          <img className="scene-layer layer-chimes" src={sceneArt} alt="" />
-          <img className="scene-layer layer-hand" src={sceneArt} alt="" />
-          <img className="scene-layer layer-ledge" src={sceneArt} alt="" />
-          <img className="scene-layer layer-leaves" src={sceneArt} alt="" />
-        </div>
-        <div className="scene-depth" aria-hidden="true" />
-        <div className="cube ceiling" /><div className="cube left-wall" /><div className="cube right-wall" />
-        <div className="window-view">
-          <div className="sun-disc" /><div className="cloud cloud-one" /><div className="cloud cloud-two" />
-          <div className="distant-hill" /><div className="leaves leaves-left" /><div className="leaves leaves-right" />
-          <div className="window-frame vertical" /><div className="window-frame horizontal" />
-        </div>
-        <div className="curtain curtain-left" /><div className="curtain curtain-right" />
-        <div className="wind-lines" aria-hidden="true"><i /><i /><i /></div>
-        <div className="rail" />
-        <div className="chime-row">
-          {active.map((id, index) => (
-            <HangingChime key={`${index}-${id}`} id={id} index={index} focused={focused === index || sourceSlot === index} motion={motion[index] ?? 0} compose={mode === 'compose'} onStrike={strike} onReplace={handleHook} onDropMaterial={(slot, material) => placeMaterial(slot, material)} />
-          ))}
-        </div>
-        <div className="sill"><div className="plant"><i /><i /><i /><b /></div><span className="sun-patch" /></div>
+      <section className={`room-stage view-${resolvedCameraView} gust-${gust % 2}${playing ? ' is-playing' : ''}${focused === null ? '' : ` focus-${focused}`}`} data-camera-view={resolvedCameraView} data-space="3d" aria-label="A summer window with hanging wind chimes">
+        <WindRoom3D
+          active={active}
+          focused={focused === null ? sourceSlot : focused}
+          motion={motion}
+          gust={gust}
+          playing={playing}
+          cameraView={resolvedCameraView}
+          compose={mode === 'compose'}
+          onStrike={strike}
+          onReplace={handleHook}
+          onDropMaterial={(slot, material) => placeMaterial(slot, material)}
+        />
       </section>
 
       {mode === 'room' && (
         <nav className="room-actions" aria-label="Wind room actions">
           <button className="primary-action" onClick={enterCompose}>Compose <span>↗</span></button>
-          <p>{audioReady === 'locked' ? 'Touch once for sound' : audioReady === 'unavailable' ? 'Sound unavailable' : title}</p>
+          <p>{audioReady === 'locked' ? 'Touch, then drag a chime' : audioReady === 'unavailable' ? 'Sound unavailable' : 'Drag a chime or the room'}</p>
         </nav>
       )}
 

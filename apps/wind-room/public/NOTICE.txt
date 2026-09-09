@@ -7,5 +7,12 @@ Strudel source: https://codeberg.org/uzu/strudel
 License: GNU Affero General Public License v3.0 or later
 Local license copy: /LICENSE.txt
 
+Wind Room renders its interactive 3D scene with Three.js r185.
+
+Three.js copyright: 2010-2026 three.js authors
+Three.js source: https://github.com/mrdoob/three.js
+License: MIT
+Local license copy: /THREE-LICENSE.txt
+
 The Wind Room package is licensed AGPL-3.0-or-later because it integrates Strudel.
 The public corresponding-source URL for the deployed build must be inserted before release.

@@ -6,7 +6,7 @@ All visible product copy is concise edited en-US.
 
 ## Data and assets
 
-V2 不依赖远程图片或声音样本。Owner 批准的原创复古漫画场景以 `approved-visual-v2.png` 保留母版，并以 537 kB 的 `approved-visual-v2.webp` 作为运行时主图；交互层只负责命中、风痕和轻微镜头反馈。音乐由 Strudel 内置合成能力与项目编排规则产生。
+V4 不依赖远程图片或声音样本。Owner 批准的原创复古漫画场景以 `approved-visual-v2.png` 保留母版，并以 537 kB 的 `approved-visual-v2.webp` 作为 WebGL 初始化失败时的回退图。主场景由 Three.js 程序几何体和本地材质实时渲染；音乐由 Strudel 内置合成能力与项目编排规则产生。
 
 ## Rights ledger
 

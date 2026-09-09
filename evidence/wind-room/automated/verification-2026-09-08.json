@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "app": "wind-room",
+  "package": "@eazo/wind-room",
+  "status": "pass",
+  "verifiedAt": "2026-09-08T16:11:11.489Z",
+  "command": "pnpm verify:app wind-room",
+  "scope": [
+    "project-contract",
+    "seven-doc-links",
+    "content-manifest",
+    "typecheck",
+    "unit-tests",
+    "production-build"
+  ],
+  "exclusions": [
+    "physical-iPhone-validation",
+    "mobile-recording",
+    "content-rights-approval",
+    "owner-release-approval"
+  ]
+}

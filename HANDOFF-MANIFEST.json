@@ -5,7 +5,7 @@
   "package": "@eazo/wind-room",
   "port": 5113,
   "skill": "compose-wind-chimes",
-  "generatedAt": "2026-09-08T17:50:33.448Z",
+  "generatedAt": "2026-09-09T04:05:11.453Z",
   "files": [
     {
       "path": ".gitignore",
@@ -19,8 +19,8 @@
     },
     {
       "path": "apps/wind-room/ARCHITECTURE.md",
-      "bytes": 1696,
-      "sha256": "7f68f5a2e3b0895aebc6325e4ec56e039b508a2ed4c9aa760e350d77d7f4bda8"
+      "bytes": 2051,
+      "sha256": "66935f190d5492e9e3346302ede7cf9597d2a1f44c72fb5e68efcf1cfa40ef5f"
     },
     {
       "path": "apps/wind-room/content/approved-visual-v1.png",
@@ -39,23 +39,33 @@
     },
     {
       "path": "apps/wind-room/content/data-manifest.json",
-      "bytes": 1257,
-      "sha256": "36f8cc000399995927ed451f62d9411ee08d9bbc659596a3624f5e5cb9354132"
+      "bytes": 1874,
+      "sha256": "577794f9efd6b0e25d4582546249ed33263b9343489f31ce33eb465e9b35ff9d"
     },
     {
       "path": "apps/wind-room/content/rights-ledger.tsv",
-      "bytes": 782,
-      "sha256": "963d67070eba913442a06aa2bd982b224f9ecb397699f49d1e212fb4346236ea"
+      "bytes": 1280,
+      "sha256": "49bf4c45c70c174eecaf37a9cd37db28c4d1914e66f826933485b959b984a796"
+    },
+    {
+      "path": "apps/wind-room/content/vintage-manga-room-v5.png",
+      "bytes": 3100895,
+      "sha256": "a0443ba8b9aead8594bc84a0de9408fb1371202bd91ce505116575ad0af4f66c"
+    },
+    {
+      "path": "apps/wind-room/content/vintage-manga-room-v5.webp",
+      "bytes": 445022,
+      "sha256": "cd5dc6c8c5e2e41464266ac9fb9f1418e0d629d53409c219460888ac223ae96c"
     },
     {
       "path": "apps/wind-room/CONTENT.md",
-      "bytes": 1022,
-      "sha256": "34b829cfa8984cb67eb7b9dccc741e508b32e667e50d29382804421a8352e28f"
+      "bytes": 1054,
+      "sha256": "8e2b236b1551df951ada3e5906720710844c06178a76e2accf16ec60dba2adbc"
     },
     {
       "path": "apps/wind-room/DESIGN.md",
-      "bytes": 2844,
-      "sha256": "5eb9fb42f46c55130705271b17c577e1b06579a813e5dd5007165a11d848a8af"
+      "bytes": 3952,
+      "sha256": "ed4dc5df6720b4e0ded57b9cdfcda0ad0d223fec2f618c2adc96e49ac276c021"
     },
     {
       "path": "apps/wind-room/dist/assets/approved-visual-v2-C8CDX5MW.webp",
@@ -68,19 +78,24 @@
       "sha256": "a85863dbbfc7722d2c4e7ae86ef318034141aef10370dce602c007768f464357"
     },
     {
-      "path": "apps/wind-room/dist/assets/index-DNVhju2q.css",
-      "bytes": 26848,
-      "sha256": "b4830fda2726a1cc4caea0726491f1d4244f0fe7f03ee4a6af2d094cd9e1e707"
+      "path": "apps/wind-room/dist/assets/index-JbmR_rQj.js",
+      "bytes": 771072,
+      "sha256": "fa508dbd59d6c31586025d10f21c7f959bfd53618837b80f0476608e89fafeca"
     },
     {
-      "path": "apps/wind-room/dist/assets/index-Dvbdx0if.js",
-      "bytes": 208664,
-      "sha256": "75a6d261e2e84fe977fdb5e21f992a8e9688c765aa374972cf9e300339ac2802"
+      "path": "apps/wind-room/dist/assets/index-txqSBXFf.css",
+      "bytes": 28883,
+      "sha256": "4e9a172250041afc163a1d2544876d841b82c23f3aea2b8d0cb796e2ab3947b4"
+    },
+    {
+      "path": "apps/wind-room/dist/assets/vintage-manga-room-v5--CCTlLu-.webp",
+      "bytes": 445022,
+      "sha256": "cd5dc6c8c5e2e41464266ac9fb9f1418e0d629d53409c219460888ac223ae96c"
     },
     {
       "path": "apps/wind-room/dist/index.html",
       "bytes": 574,
-      "sha256": "8db31e07d280a8a44946560026a539283e17baf484adefa2d033d7000d5b0f02"
+      "sha256": "c29381e4c2a8dfe9fac25d82bc2be6fc4467ea39ce16288bbc0b7a63398ed814"
     },
     {
       "path": "apps/wind-room/dist/LICENSE.txt",
@@ -89,8 +104,13 @@
     },
     {
       "path": "apps/wind-room/dist/NOTICE.txt",
-      "bytes": 451,
-      "sha256": "79c20e84fc6383e3d815bdefb73bf2e367e9a14d98b546fbff15e4a586a23924"
+      "bytes": 667,
+      "sha256": "8bef23f7d08a1b66f8df970f8e4f12f46f5a1824d8eb90ea7b3c3a623bad44f1"
+    },
+    {
+      "path": "apps/wind-room/dist/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
     },
     {
       "path": "apps/wind-room/index.html",
@@ -104,8 +124,8 @@
     },
     {
       "path": "apps/wind-room/package.json",
-      "bytes": 535,
-      "sha256": "de4af227066e9bfe8c9a959f59d6c3425d46b7fc5560496ad731a00a0f0c1162"
+      "bytes": 590,
+      "sha256": "6a5b9816dbf66ab2cc0507047e770442a2d7e12dfe236955c7f8fdfbeae0caff"
     },
     {
       "path": "apps/wind-room/PRODUCT.md",
@@ -119,8 +139,13 @@
     },
     {
       "path": "apps/wind-room/public/NOTICE.txt",
-      "bytes": 451,
-      "sha256": "79c20e84fc6383e3d815bdefb73bf2e367e9a14d98b546fbff15e4a586a23924"
+      "bytes": 667,
+      "sha256": "8bef23f7d08a1b66f8df970f8e4f12f46f5a1824d8eb90ea7b3c3a623bad44f1"
+    },
+    {
+      "path": "apps/wind-room/public/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
     },
     {
       "path": "apps/wind-room/README.md",
@@ -129,18 +154,18 @@
     },
     {
       "path": "apps/wind-room/RELEASE.md",
-      "bytes": 1013,
-      "sha256": "33bfe54effd4bc80b35a7f0ff61cd973f7f72dd7ecbbaf45ee2e27c2cf36c5d4"
+      "bytes": 962,
+      "sha256": "5ab01c5c31e7b3d99a1082bc8bcf974ad3930c08babf0bbca1b42c24b068d647"
     },
     {
       "path": "apps/wind-room/src/App.tsx",
-      "bytes": 15367,
-      "sha256": "82844c9f133013af1a0467a1d70192be203fb9955a15801eb71644d6a6460bb4"
+      "bytes": 11347,
+      "sha256": "2366a9e0c928cfa7239401ef0a314533472ed69ce1c94f8de9330179535caacb"
     },
     {
       "path": "apps/wind-room/src/audio.ts",
-      "bytes": 3440,
-      "sha256": "aedf09c6ee3e8ef898631b897932cd73a0557c43e687c4115bd82e253f837208"
+      "bytes": 3683,
+      "sha256": "f5246718591bd55f59a4b576f19505ab190fb7ccbe59a0c07a35c6fe3c06bd49"
     },
     {
       "path": "apps/wind-room/src/chimes.ts",
@@ -184,18 +209,23 @@
     },
     {
       "path": "apps/wind-room/src/styles.css",
-      "bytes": 32494,
-      "sha256": "4b1cd50609d7485aeb2ae21b920006e0527149056e66477d6179a9ddcea45802"
+      "bytes": 35309,
+      "sha256": "dbe8161fe47b8a4fcea5111237a24cffd9a4256052726d578dfd05a952246d4c"
+    },
+    {
+      "path": "apps/wind-room/src/WindRoom3D.tsx",
+      "bytes": 31083,
+      "sha256": "a905a83678641451d81d35498e777476e218f89897bcaf906e63a2cce46b6261"
     },
     {
       "path": "apps/wind-room/TESTING.md",
-      "bytes": 4762,
-      "sha256": "f4ae30b9fdc892e4b8f956d1325fb4b61564da8c799933c522e18759c9200bcb"
+      "bytes": 8055,
+      "sha256": "5ded337e4ed541f4e53eac5374f58bf42907283f2dc2f255d8a7fad8c7967a5f"
     },
     {
       "path": "apps/wind-room/tests/e2e/project.spec.ts",
-      "bytes": 4594,
-      "sha256": "0101c2f87cd46f522e5acd91eaa2770af4201bd8c8cf600d7ad208b232ba7a58"
+      "bytes": 6188,
+      "sha256": "6bcae9dec39aa132615e5c38d2d2ce5ca289ab4602fc4736ec34f780aa91a7a1"
     },
     {
       "path": "apps/wind-room/tsconfig.json",
@@ -218,19 +248,24 @@
       "sha256": "a85863dbbfc7722d2c4e7ae86ef318034141aef10370dce602c007768f464357"
     },
     {
-      "path": "build/assets/index-DNVhju2q.css",
-      "bytes": 26848,
-      "sha256": "b4830fda2726a1cc4caea0726491f1d4244f0fe7f03ee4a6af2d094cd9e1e707"
+      "path": "build/assets/index-JbmR_rQj.js",
+      "bytes": 771072,
+      "sha256": "fa508dbd59d6c31586025d10f21c7f959bfd53618837b80f0476608e89fafeca"
     },
     {
-      "path": "build/assets/index-Dvbdx0if.js",
-      "bytes": 208664,
-      "sha256": "75a6d261e2e84fe977fdb5e21f992a8e9688c765aa374972cf9e300339ac2802"
+      "path": "build/assets/index-txqSBXFf.css",
+      "bytes": 28883,
+      "sha256": "4e9a172250041afc163a1d2544876d841b82c23f3aea2b8d0cb796e2ab3947b4"
+    },
+    {
+      "path": "build/assets/vintage-manga-room-v5--CCTlLu-.webp",
+      "bytes": 445022,
+      "sha256": "cd5dc6c8c5e2e41464266ac9fb9f1418e0d629d53409c219460888ac223ae96c"
     },
     {
       "path": "build/index.html",
       "bytes": 574,
-      "sha256": "8db31e07d280a8a44946560026a539283e17baf484adefa2d033d7000d5b0f02"
+      "sha256": "c29381e4c2a8dfe9fac25d82bc2be6fc4467ea39ce16288bbc0b7a63398ed814"
     },
     {
       "path": "build/LICENSE.txt",
@@ -239,8 +274,13 @@
     },
     {
       "path": "build/NOTICE.txt",
-      "bytes": 451,
-      "sha256": "79c20e84fc6383e3d815bdefb73bf2e367e9a14d98b546fbff15e4a586a23924"
+      "bytes": 667,
+      "sha256": "8bef23f7d08a1b66f8df970f8e4f12f46f5a1824d8eb90ea7b3c3a623bad44f1"
+    },
+    {
+      "path": "build/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
     },
     {
       "path": "config/eazo-sdk-browser-shims.ts",
@@ -291,6 +331,11 @@
       "path": "docs/standards/WORKFLOW.md",
       "bytes": 1183,
       "sha256": "a53c2e7a1cd9724e6f5b28c6585eaab213d4133329f97ca2cb714f9513a07545"
+    },
+    {
+      "path": "evidence/wind-room/automated/verification-2026-09-08.json",
+      "bytes": 473,
+      "sha256": "9afc3732b9cc2dd70b37a821295dbfbf509f82010d0a24ca691a90122fecc33c"
     },
     {
       "path": "evidence/wind-room/implementation-v1-landscape.png",
@@ -348,9 +393,94 @@
       "sha256": "f065db5e19ac33a98536918e3002785f1e25cda971a535cdd9d84cf8fe4670eb"
     },
     {
+      "path": "evidence/wind-room/implementation-v4-3d-auto.png",
+      "bytes": 162513,
+      "sha256": "d75359aabc86ef1a7128b9bf87c2293388cf977ccaa23ccdd981858bc0029735"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v4-3d-compose.png",
+      "bytes": 166075,
+      "sha256": "d293b5d6311548f3b393d4911f98dacb76da9db7fa9bfccdbccd7d177bd22bad"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v4-3d-front.png",
+      "bytes": 138106,
+      "sha256": "f2e7d98a6e6c2d83396a26572aaaea514bd64503e27eae8432a70e74f2cf63a6"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v4-3d-landscape.png",
+      "bytes": 176767,
+      "sha256": "5b98c2f583b3948210f021fbdf1f3168f04b57a9cbda0b824146cab2c6befc20"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v4-3d-motion.webm",
+      "bytes": 1207726,
+      "sha256": "d2a738b6fb918fd6e05c008456402e54d3a4bf8087dd94499c59852e6ec38c4c"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v4-3d-touch.png",
+      "bytes": 149234,
+      "sha256": "8128312eeebbe7afd352a154bdb9991eb566b84875e0fe3553ebf1cfa7588ec9"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v5-vintage-manga-b.png",
+      "bytes": 693576,
+      "sha256": "b3d7b65f212a87ce8ac487f6e4f89f00f17382f8e39f6f0dbc4b971a27bb8c0a"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v5-vintage-manga.png",
+      "bytes": 696063,
+      "sha256": "7e87c28bcad65bee740fe1aeb39f947f139d410c860e7f626320087d2962e7e2"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v6-brass-focus-b.png",
+      "bytes": 344509,
+      "sha256": "ef5ef6d925196394704f9488bc2d59510b954033e9b8cf201224f5dc57529293"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v6-brass-focus-c.png",
+      "bytes": 565158,
+      "sha256": "b79817a68a8dd8c41d557bc087120369d197b5ab7e4113860f86343f3b27d1e0"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v6-brass-focus.png",
+      "bytes": 363583,
+      "sha256": "6a46f447d6b44708ff80c0c17c6f23586619b2bc189c1d298c85c3508771f8d9"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v6-full-3d-front-b.png",
+      "bytes": 434795,
+      "sha256": "0210f5827f5911d6358082396d2066571154ce41b13004c9694236017499899d"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v6-full-3d-front-c.png",
+      "bytes": 567174,
+      "sha256": "0fac438d9fd9d0086b511114a9cebefa104c0e7d97914618a65285ce94548d12"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v6-full-3d-front.png",
+      "bytes": 413062,
+      "sha256": "9918f1053fb15da6330416a3c93d1019fa6a91bd40d73fabc1043a9d64e246de"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v7-3d-interaction.webm",
+      "bytes": 2011883,
+      "sha256": "fa148eddf08a01ae67252fd13ee5b91b0e9a3808a83707979bbdcea85dd5b727"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v7-direct-chime-drag.png",
+      "bytes": 565621,
+      "sha256": "3fa2cc25776b2a3d4f3f6a090288b4156e730bc0bee834f9e07700ad6e07fd50"
+    },
+    {
+      "path": "evidence/wind-room/implementation-v7-orbit-drag.png",
+      "bytes": 548984,
+      "sha256": "f94161c5c94fb7dee931c3a75f41394310e09584f63cbca41bf6f53ec3108421"
+    },
+    {
       "path": "HANDOFF-STATUS.md",
-      "bytes": 818,
-      "sha256": "d51fd0534ac5e6c16ede611712bd4eafc08531a9f2eb8c2fc5951e6f73ceb369"
+      "bytes": 1028,
+      "sha256": "b4265548bd24aa0da58b4cf7df64d8ed3252531eb27fb8323261c08551c34022"
     },
     {
       "path": "LICENSE",
@@ -499,8 +629,8 @@
     },
     {
       "path": "pnpm-lock.yaml",
-      "bytes": 108437,
-      "sha256": "a0590e8d57595bd8e03afa6a20e57f4325b3eb32f744174f166a5724ce1f73ce"
+      "bytes": 73567,
+      "sha256": "606a49fdb144a14d5355f884324ca75dd9c3ddf640fe08857cadf7c2a9f561b5"
     },
     {
       "path": "pnpm-workspace.yaml",
@@ -509,8 +639,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 956,
-      "sha256": "3ef0c868ed7cc1d3876c7d58bbc153f762b11555152e11847454e2e1157a3a57"
+      "bytes": 1023,
+      "sha256": "97c8e30980807562256b0a8df348d9c74bd2fdb7038a4e9a9655eb54f8bdbae4"
     },
     {
       "path": "scripts/refresh-manifest.mjs",
@@ -539,8 +669,48 @@
     },
     {
       "path": "skills/compose-wind-chimes/SKILL.md",
-      "bytes": 1028,
-      "sha256": "b58881f5657625bc8ac5e5b56e4378e418871d2ee8a6594bfdc29a2661c63aea"
+      "bytes": 1072,
+      "sha256": "07aa2f18f90d33097e503efb6849931352ee8fca722e3e4e55fff4bfc9ac6df2"
+    },
+    {
+      "path": "specs/013-wind-room/checklists/requirements.md",
+      "bytes": 1350,
+      "sha256": "5b91478fc7827cf58ab17981398c9829cd4d475910be0c1bfa035057804a8715"
+    },
+    {
+      "path": "specs/013-wind-room/contracts/host-adapter.md",
+      "bytes": 879,
+      "sha256": "a94a61599f40208587e244450ec02e7b6753fc1c84560ee76559498688c8e39d"
+    },
+    {
+      "path": "specs/013-wind-room/data-model.md",
+      "bytes": 1613,
+      "sha256": "b3f6ddeb4998249ef9d0d899d295a32c9852681cfc045df51c3c9b4a42908bee"
+    },
+    {
+      "path": "specs/013-wind-room/plan.md",
+      "bytes": 4308,
+      "sha256": "4860025bec74d4ba528de6855ab53eb402c7938579db1b708646f806e4e6d08c"
+    },
+    {
+      "path": "specs/013-wind-room/quickstart.md",
+      "bytes": 667,
+      "sha256": "7e9054991605f1cc8d25876b5106367cc3cf7ee3684e2017336ea8d8e262c296"
+    },
+    {
+      "path": "specs/013-wind-room/research.md",
+      "bytes": 2215,
+      "sha256": "e5a9ece1f33fd9e9700e3e848c900a2aa0f0e4430675ebc12144512d2e6ea8e3"
+    },
+    {
+      "path": "specs/013-wind-room/spec.md",
+      "bytes": 12544,
+      "sha256": "ee567376fe8decd227fc9fd63d461de4673c2c77823846a74f826778392e5a17"
+    },
+    {
+      "path": "specs/013-wind-room/tasks.md",
+      "bytes": 7493,
+      "sha256": "ed6342a0f111bc47ecb82af2f383fda12f74caf452942013d33fbf32990e73de"
     },
     {
       "path": "tests/e2e/support.ts",
