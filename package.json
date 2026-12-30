@@ -17,12 +17,14 @@
     "lint": "oxlint --ignore-pattern '**/node_modules/**' --deny-warnings apps/wind-room packages scripts",
     "typecheck": "pnpm -r --if-present typecheck",
     "test": "vitest run apps/wind-room/src --passWithNoTests",
-    "build": "pnpm --filter @eazo/wind-room build",
+    "build": "pnpm --filter @eazo/wind-room build && node scripts/artifacts.mjs dist --record",
     "test:e2e": "playwright test",
     "skill:validate": "node skills/compose-wind-chimes/scripts/showcase.mjs --json",
-    "manifest:refresh": "node scripts/refresh-manifest.mjs",
+    "manifest:refresh": "node scripts/refresh-manifest.mjs && node scripts/artifacts.mjs build --record",
+    "integrity:build": "node scripts/artifacts.mjs build",
+    "integrity:dist": "node scripts/artifacts.mjs dist",
     "integrity": "node scripts/validate-package.mjs",
-    "verify": "pnpm integrity && pnpm skill:validate && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+    "verify": "pnpm integrity && pnpm integrity:build && pnpm skill:validate && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm integrity:dist"
   },
   "devDependencies": {
     "@playwright/test": "1.62.1",
