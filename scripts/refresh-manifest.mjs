@@ -7,6 +7,14 @@ const manifestPath = path.join(root, 'HANDOFF-MANIFEST.json');
 const previous = JSON.parse(await readFile(manifestPath, 'utf8'));
 const ignored = new Set([
   '.git',
+  '.agents',
+  '.specify',
+  '.vite',
+  'coverage',
+  'dist',
+  'build',
+  'BUILD-MANIFEST.json',
+  'DIST-MANIFEST.json',
   'HANDOFF-MANIFEST.json',
   'node_modules',
   'playwright-report',
@@ -19,7 +27,8 @@ async function walk(directory) {
   entries.sort((left, right) => left.name.localeCompare(right.name));
 
   for (const entry of entries) {
-    if (ignored.has(entry.name) || entry.name === '.DS_Store' || entry.name.startsWith('.env')) continue;
+    if (ignored.has(entry.name) && (entry.name !== 'build' || directory === root)) continue;
+    if (entry.name === '.DS_Store' || entry.name.startsWith('.env')) continue;
     const absolute = path.join(directory, entry.name);
     if (entry.isDirectory()) {
       await walk(absolute);

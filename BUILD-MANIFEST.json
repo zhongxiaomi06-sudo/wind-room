@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "directory": "build",
+  "files": [
+    {
+      "path": "build/LICENSE.txt",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "build/NOTICE.txt",
+      "bytes": 667,
+      "sha256": "8bef23f7d08a1b66f8df970f8e4f12f46f5a1824d8eb90ea7b3c3a623bad44f1"
+    },
+    {
+      "path": "build/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "build/assets/approved-visual-v2-C8CDX5MW.webp",
+      "bytes": 537440,
+      "sha256": "734671f50a8a2738b596c891a4e36424dbb166f5a0ad84e7401a59f9ec3a5783"
+    },
+    {
+      "path": "build/assets/dist-B_wIfByU.js",
+      "bytes": 650665,
+      "sha256": "a85863dbbfc7722d2c4e7ae86ef318034141aef10370dce602c007768f464357"
+    },
+    {
+      "path": "build/assets/index-JbmR_rQj.js",
+      "bytes": 771072,
+      "sha256": "fa508dbd59d6c31586025d10f21c7f959bfd53618837b80f0476608e89fafeca"
+    },
+    {
+      "path": "build/assets/index-txqSBXFf.css",
+      "bytes": 28883,
+      "sha256": "4e9a172250041afc163a1d2544876d841b82c23f3aea2b8d0cb796e2ab3947b4"
+    },
+    {
+      "path": "build/assets/vintage-manga-room-v5--CCTlLu-.webp",
+      "bytes": 445022,
+      "sha256": "cd5dc6c8c5e2e41464266ac9fb9f1418e0d629d53409c219460888ac223ae96c"
+    },
+    {
+      "path": "build/index.html",
+      "bytes": 574,
+      "sha256": "c29381e4c2a8dfe9fac25d82bc2be6fc4467ea39ce16288bbc0b7a63398ed814"
+    }
+  ]
+}
